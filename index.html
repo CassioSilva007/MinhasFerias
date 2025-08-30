@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Minhas Férias</title>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#carrosel">Livros que eu li</a></li>
+          <li><a href="#sobre-coisas">Sobre coisas</a></li>
+          <li><a href="#comentario">Comentario</a></li>
+        </ul>
+      </nav>
+      <h1>MINHAS FÉRIAS</h1>
+    </header>
+    <main>
+      <div class="carrosel-livros" id="carrosel">
+        <h1>Livros que eu li</h1>
+        <div class="carrosel-imagens">
+          <img src="imagens/homem-aranha.jpg" alt="" />
+          <img src="imagens/pj1.jpg" alt="" />
+          <img src="imagens/pj2.jpg" alt="" />
+          <img src="imagens/pj3.jpg" alt="" />
+          <img src="imagens/pj4.jpg" alt="" />
+          <img src="imagens/homem-aranha.jpg" alt="" />
+          <img src="imagens/pj1.jpg" alt="" />
+          <img src="imagens/pj2.jpg" alt="" />
+          <img src="imagens/pj3.jpg" alt="" />
+          <img src="imagens/pj4.jpg" alt="" />
+        </div>
+      </div>
+      <div class="sobre-coisas" id="sobre-coisas">
+        <h1>Coisas que eu fiz</h1>
+        <p>Passe o mouse por cima para ver uma mensagem </p>
+      </div>
+      <div class="o-que-eu-fiz">
+        <div class="coisa">
+          <img src="imagens/estudos.jpg" alt="" />
+          <h2>Estudei</h2>
+          <p>Estudei progamação e matérias convencionais nas férias com o intuito de estudar para vestibulares no final do ano e melhorar os meus códigos</p>
+        </div>
+        <div class="coisa">
+          <img src="imagens/futebol.jpg" alt="" />
+          <h2>Joguei bola com os amigos</h2>
+          <p>Tentei jogar bola com uns amigos do meu irmão &#128514;</p>
+        </div>
+        <div class="coisa">
+          <img src="imagens/academia.jpg" alt="" />
+          <h2>Fiz academia</h2>
+          <p>Fiz academia pelo menos três dias na semana com o intuti de melhorar fisicamente e a minha saúde</p>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <h1>Deixe o seu comentário sobre as minhas férias</h1>
+      <form action="">
+        <ul>
+          <li><h2>Nome</h2></li>
+          <li><input type="text" id="nome" /></li>
+          <li><h2>Email:</h2></li>
+          <li><input type="text" id="email" /></li>
+        </ul>
+        <h1>Comentário</h1>
+        <div class="comentario">
+          <textarea name="" id="comentario"></textarea>
+        </div>
+        <button id="enviar" onclick="envia()">Enviar</button>
+      </form>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
